@@ -1,5 +1,5 @@
 # HASCL
-Enhancing GNN Representations via Homophily-Aware Subgraphs with Multi-Objective Learning (IEEE DSAA'26)
+Enhancing GNN Representations via Homophily-Aware Subgraphs with Multi-Objective Learning (Accepted in IEEE DSAA'26)
 
 ## 1. At first install all the required libraries
 ### Requirements
